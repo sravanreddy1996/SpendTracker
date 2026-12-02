@@ -65,3 +65,116 @@ using any JS framework in this project
 Do not modify any other part of the page.
 
 git commit -m "landing: add youtube modal on see how it works click"
+
+
+====================================================
+The content of Claude.md file must have
+
+## Project Context
+
+Briefly describe what the project builds or modifies, who it serves, and its main capabilities.
+
+**Project:** [Short project description.]
+
+Example: “This is a backend for a health-tracking application that stores patient BMI records and exposes CRUD APIs.”
+
+## Architecture
+
+Explain how the codebase is structured and where responsibilities belong. Name the actual directories or modules used by this project.
+
+- Routes or API endpoints: [directory or module]
+- Business logic: [directory or module]
+- Schemas and validation: [directory or module]
+- Persistence and data access: [directory or module]
+
+Put new code in the appropriate layer and follow the established boundaries.
+
+## Code style
+
+Describe how code should look and which conventions contributors should follow.
+
+- [Language, formatting, and typing conventions]
+- [Preferred patterns for request and response schemas]
+- Keep functions small and focused.
+
+## Preferred libraries
+
+Specify the tools and frameworks to use for common tasks.
+
+- APIs: [preferred framework]
+- Validation: [preferred library]
+- ORM or persistence: [preferred library or approach]
+- Do not introduce new dependencies unless necessary.
+
+## Commands
+
+List exact commands for installing dependencies, running the project, testing, and maintaining it.
+
+- Install dependencies: `[command]`
+- Run the development server: `[command]`
+- Run tests: `[command]`
+
+## Critical rules
+
+Highlight important warnings, edge cases, and things to avoid.
+
+- [Files or components that should not be modified unless absolutely necessary]
+- [Important input, identifier, or data-handling constraints]
+- [Other project-specific risks or invariants]
+
+
+---- Elaborated: 
+# Content of `CLAUDE.md`
+
+## Project Context
+
+A short description of the project so Claude immediately understands what it is building or modifying.
+
+**Example:**  
+This is a FastAPI backend for a health-tracking application that stores patient BMI records and exposes CRUD APIs.
+
+## Architecture
+
+Explains how the codebase is structured and where things belong.
+
+**Example:**
+- Routes live in `routers/`
+- Business logic lives in `services/`
+- Schemas live in `schemas/`
+- Persistence logic lives in `repository/`
+
+## Code style
+
+Tells Claude how code should look and what conventions to follow.
+
+**Example:**
+- Use Python type hints everywhere.
+- Prefer Pydantic models for request and response schemas.
+- Keep functions small and focused.
+
+## Preferred libraries
+
+Constrains what tools and frameworks should be used.
+
+**Example:**
+- Use FastAPI for APIs.
+- Use Pydantic for validation.
+- Use SQLAlchemy for ORM.
+- Do not introduce new dependencies unless necessary.
+
+## Commands
+
+Lists exact commands for running, testing, and maintaining the project.
+
+**Example:**
+- Install dependencies: `pip install -r requirements.txt`
+- Run dev server: `uvicorn main:app --reload`
+- Run tests: `pytest`
+
+## Critical rules
+
+Highlights critical warnings, edge cases, and things to avoid.
+
+**Example:**
+- Do not modify `database.py` unless absolutely necessary.
+- Patient IDs are provided by the client; do not auto-generate UUIDs.
